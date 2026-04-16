@@ -219,10 +219,10 @@
     padding: 10px;
   }
   .header-text {
-    text-align: start;
+    text-align: center;
   }
   .header-text p {
-    font-size: 14px;
+    font-size: 12px;
   }
   .nav {
     display: none;
@@ -244,7 +244,16 @@
 }
 
 @media (max-width: 1024px) {
-  .header {
-    flex-direction: reverse-column;
+ .nav {
+    display: none;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .auth {
+    gap: 20px;
+  }
+  .logo-menus-auth {
+    padding: 10px;
   }
 }
