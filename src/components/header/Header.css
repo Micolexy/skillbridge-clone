@@ -67,6 +67,7 @@
   color: #fff;
   cursor: pointer;
   transition: all 0.3s ease;
+  text-decoration:none;
 }
 .auth .login:hover {
   background: rgb(230, 135, 0);
@@ -80,6 +81,7 @@
   padding: 10px 20px ;
   color: rgba(38, 38, 38, 1);
   cursor: pointer;
+  text-decoration:none;
   transition: all 0.3s ease;
 }
 .auth .signup:hover {
@@ -235,11 +237,11 @@
     display: block;
   }
   .auth {
-    gap: 20px;
+    gap: 10px;
     font-size: 14px;
   }
   .auth .signup {
-    padding: 20px 15px;
+    padding: 20px 10px;
   }
 }
 
@@ -251,7 +253,7 @@
     display: block;
   }
   .auth {
-    gap: 20px;
+    gap: 15px;
   }
   .logo-menus-auth {
     padding: 10px;

@@ -28,8 +28,8 @@ export function LoginPage() {
     <div>
       <Header />
       <div className="login-page">
-        <div className="tmonies-login">
-          <div className="tmonies-cont">
+        <div className="login-layout">
+          <div className="login-testimony">
             <h3>Students Testimonals</h3>
             <p>
               Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam
@@ -63,7 +63,7 @@ export function LoginPage() {
             </div>
           </div>
 
-          <div className="auth-card">
+          <div className="login-auth-card">
             <h2>Login</h2>
             <p>Welcome back! Please log in to access your account.</p>
 

@@ -1,6 +1,7 @@
 import "./Header.css";
 import { FaArrowRight } from "react-icons/fa";
 import { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -44,8 +45,8 @@ export function Header() {
         </div>
         {/* signup and login */}
         <div className="auth">
-          <button className="signup">Sign Up</button>
-          <button className="login">Login</button>
+          <Link to="/signup" className="signup">Sign Up</Link>
+          <Link to="/login" className="login">Login</Link>
            {/* Toggle */}
         <div
           className={`menu-toggle ${menuOpen ? "active" : ""}`}
