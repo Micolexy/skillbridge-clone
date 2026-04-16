@@ -10,6 +10,7 @@ import {
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import { testimonies } from "../../data/testimonies";
+import { Footer } from "../../components/footer/Footer";
 
 export function Signup() {
   const [showPassword, setShowPassword] = useState(false);
@@ -125,6 +126,7 @@ export function Signup() {
       </div>
         </div>
       </div>
+      <Footer />
     </div>
   );
 }
