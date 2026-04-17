@@ -130,7 +130,7 @@
 }
 
 .third-section {
-  margin-top: 10px;
+  margin-top: 30px;
   margin-bottom: 20px;
 }
 .third {
@@ -165,7 +165,39 @@
 .play-icon {
   color: #fff;
 }
-
+.benefit-section {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+.benefit-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.benefit-text{
+width:70%;
+}
+.benefit-text h3 {
+  margin:0;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 38px;
+}
+.benefit-text p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height:1.6;
+}
+.benefit-btn  {
+  padding: 10px 15px;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  font-size:14px;
+}
 @media (max-width: 640px) {
   .homepage-content {
     padding: 20px 16px;
@@ -211,6 +243,17 @@
     width: 80px;
     height: 40px;
   }
+  .third {
+    height: 45vh;
+  }
+  .benefit-header {
+  flex-direction:column;
+  align-items:start;
+  gap:10px;
+}
+.benefit-text{
+width:100%;
+}
 }
 
 @media (max-width: 1024px) {

@@ -1,11 +1,13 @@
 import { Header } from "../../components/header/Header";
 import { Footer } from "../../components/footer/Footer";
 import "./HomePage.css";
-import { NavLink } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import { FaPlay } from "react-icons/fa";
-
+import { BenefitsGrid } from "../../components/BenefitsGrid";
 
 export function HomePage() {
+  const navigate = useNavigate();
+
   const logos = [
     "/icons/zapier.png",
     "/icons/spotify.png",
@@ -52,15 +54,40 @@ export function HomePage() {
             ))}
           </div>
         </div>
-      </div>
-      {/* third-section */}
-      <div className="third-section">
-        <div className="third">
-          <button className="play-btn">
-            <FaPlay className="play-icon"/>
-          </button>
+        {/* third-section */}
+        <div className="third-section">
+          <div className="third">
+            <button className="play-btn">
+              <FaPlay className="play-icon" />
+            </button>
+          </div>
         </div>
+        {/* benefits section */}
+        <div className="benefit-section">
+          <div className="benefit-header">
+            <div className="benefit-text">
+              <h3>Benefits</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam
+                eget elit id imperdiet et. Cras eu sit dignissim lorem nibh et.
+                Ac cum eget habitasse in velit fringilla feugiat senectus in.
+              </p>
+            </div>
+            <div>
+              <button
+                className="benefit-btn"
+                onClick={() => navigate("/benefits")}
+              >
+                View All
+              </button>
+            </div>
+          </div>
+          {/* benefits */}
+          <BenefitsGrid />
+        </div>
+        {/* our courses */}
       </div>
+
       <Footer />
     </div>
   );
