@@ -18,7 +18,7 @@ export const testimonies = [
     image: "/images/emily.png",
   },
   {
-    id: 3,
+    id: 4,
     text: `I enrolled in the graphic design course as a beginner, and it was the perfect starting point. The instructor's guidance and feedback improved my design abilities significantly. I'm grateful for this course!`,
     name: "Michael K",
     image: "/images/michael.png",

@@ -165,39 +165,52 @@
 .play-icon {
   color: #fff;
 }
-.benefit-section {
-  margin-top: 30px;
+.benefit-section,
+.course-section,
+.testimonial-section {
+  margin-top: 50px;
   margin-bottom: 20px;
 }
-.benefit-header {
+.benefit-header,
+.course-header,
+.testimonial-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
-.benefit-text{
-width:70%;
+.benefit-text,
+.course-text,
+.testimonial-text {
+  width: 70%;
 }
-.benefit-text h3 {
-  margin:0;
+.benefit-text h3,
+.course-text h3,
+.testimonial-text h3 {
+  margin: 0;
   font-weight: 600;
   font-style: SemiBold;
   font-size: 38px;
 }
-.benefit-text p {
+.benefit-text p,
+.course-text p,
+.testimonial-text p {
   font-weight: 400;
   font-style: Regular;
   font-size: 16px;
-  line-height:1.6;
+  line-height: 1.6;
 }
-.benefit-btn  {
+.benefit-btn,
+.course-btn,
+.testimonial-btn {
   padding: 10px 15px;
   background: #fff;
   color: #000;
   cursor: pointer;
   border: none;
   border-radius: 10px;
-  font-size:14px;
+  font-size: 14px;
 }
+
 @media (max-width: 640px) {
   .homepage-content {
     padding: 20px 16px;
@@ -246,14 +259,18 @@ width:70%;
   .third {
     height: 45vh;
   }
-  .benefit-header {
-  flex-direction:column;
-  align-items:start;
-  gap:10px;
-}
-.benefit-text{
-width:100%;
-}
+  .benefit-header,
+  .course-header,
+  .testimonial-header {
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+  }
+  .benefit-text,
+  .course-text,
+  .testimonial-text {
+    width: 100%;
+  }
 }
 
 @media (max-width: 1024px) {

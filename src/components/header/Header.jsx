@@ -29,9 +29,9 @@ export function Header() {
       <div className="logo-menus-auth">
         {/* logo and desktop menu */}
         <div className="logo-menu">
-          <div className="logo">
+          <Link to="/" className="logo">
             <img src="/icons/logo.png" alt="" />
-          </div>
+          </Link>
           <div className="menu">
             {/* destktop menu */}
             <ul className="nav">

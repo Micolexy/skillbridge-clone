@@ -3,7 +3,9 @@ import { Footer } from "../../components/footer/Footer";
 import "./HomePage.css";
 import { NavLink, useNavigate } from "react-router-dom";
 import { FaPlay } from "react-icons/fa";
-import { BenefitsGrid } from "../../components/BenefitsGrid";
+import { BenefitsGrid } from "../../components/benefitsgrid/BenefitsGrid";
+import { CoursesGrid } from "../../components/coursegrid/CoursesGrid";
+import { TestimonialGrid } from "../../components/testimonialgrid/TestimonialGrid";
 
 export function HomePage() {
   const navigate = useNavigate();
@@ -86,6 +88,51 @@ export function HomePage() {
           <BenefitsGrid />
         </div>
         {/* our courses */}
+        <div className="course-section">
+          <div className="course-header">
+            <div className="course-text">
+              <h3>Our Courses</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam
+                eget elit id imperdiet et. Cras eu sit dignissim lorem nibh et.
+                Ac cum eget habitasse in velit fringilla feugiat senectus in.
+              </p>
+            </div>
+            <div>
+              <button
+                className="course-btn"
+                onClick={() => navigate("/course")}
+              >
+                View All
+              </button>
+            </div>
+          </div>
+          {/* courses */}
+            <CoursesGrid />
+        </div>
+        {/* testimonial */}
+        <div className="testimonial-section">
+          <div className="testimonial-header">
+            <div className="testimonial-text">
+              <h3>Our Testimonials</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam
+                eget elit id imperdiet et. Cras eu sit dignissim lorem nibh et.
+                Ac cum eget habitasse in velit fringilla feugiat senectus in.
+              </p>
+            </div>
+            <div>
+              <button
+                className="testimonial-btn"
+                onClick={() => navigate("/testimony")}
+              >
+                View All
+              </button>
+            </div>
+          </div>
+          {/* testimoails */}
+          <TestimonialGrid />
+        </div>
       </div>
 
       <Footer />

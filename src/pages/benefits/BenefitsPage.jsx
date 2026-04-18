@@ -1,8 +1,8 @@
 
 
-import { BenefitsGrid } from "../components/BenefitsGrid";
+import { BenefitsGrid } from "../../components/benefitsgrid/BenefitsGrid";
 
-export default function BenefitsPage() {
+export  function BenefitsPage() {
   return (
     <div className="benefits-page">
       <h2>All Benefits</h2>

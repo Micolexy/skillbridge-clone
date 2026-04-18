@@ -1,4 +1,4 @@
-import { benefits } from "../data/benefits";
+import { benefits } from "../../data/benefits";
 import "./Benefits.css";
 
 export function BenefitsGrid() {
