@@ -7,6 +7,7 @@ import {BenefitsPage} from "./pages/benefits/BenefitsPage";
 import './App.css'
 import {CoursePage} from "./pages/courses/CoursePage";
 import {TestimonialPage} from "./pages/testimonial/TestimonialPage";
+import {FaqPage }from "./pages/faqpage/FaqPage";
 
 function App() {
  
@@ -18,6 +19,7 @@ function App() {
       <Route path="/benefits" element={<BenefitsPage />} />
       <Route path="/course" element={<CoursePage />} />
       <Route path="/testimony" element={<TestimonialPage />} />
+      <Route path="/faq" element={<FaqPage />} />
     </Routes>
   )
 }

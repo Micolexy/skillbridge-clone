@@ -7,6 +7,7 @@ import { BenefitsGrid } from "../../components/benefitsgrid/BenefitsGrid";
 import { CoursesGrid } from "../../components/coursegrid/CoursesGrid";
 import { TestimonialGrid } from "../../components/testimonialgrid/TestimonialGrid";
 import { useState } from "react";
+import { FaqList } from "../../components/faqlist/FaqList";
 
 export function HomePage() {
   const navigate = useNavigate();
@@ -284,6 +285,31 @@ export function HomePage() {
             </div>
           </div>
         </div>
+        {/* FAQ */}
+       
+<div className="faq-section">
+  <div className="faq-body">
+    
+   
+    <div className="all-faq">
+      <h2>Frequently Asked Questions</h2>
+      <p>
+        Still you have any questions? Contact our Team via
+        support@skillbridge.com
+      </p>
+
+      <button onClick={() => navigate("/faq")}>
+        See All FAQ's
+      </button>
+    </div>
+
+    {/* right side */}
+    <div className="faqs">
+      <FaqList />
+    </div>
+
+  </div>
+</div>
       </div>
 
       <Footer />
