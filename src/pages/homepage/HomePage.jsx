@@ -2,13 +2,15 @@ import { Header } from "../../components/header/Header";
 import { Footer } from "../../components/footer/Footer";
 import "./HomePage.css";
 import { NavLink, useNavigate } from "react-router-dom";
-import { FaPlay } from "react-icons/fa";
+import { FaPlay, FaCheck, FaTimes } from "react-icons/fa";
 import { BenefitsGrid } from "../../components/benefitsgrid/BenefitsGrid";
 import { CoursesGrid } from "../../components/coursegrid/CoursesGrid";
 import { TestimonialGrid } from "../../components/testimonialgrid/TestimonialGrid";
+import { useState } from "react";
 
 export function HomePage() {
   const navigate = useNavigate();
+  const [plan, setPlan] = useState("monthly");
 
   const logos = [
     "/icons/zapier.png",
@@ -108,7 +110,7 @@ export function HomePage() {
             </div>
           </div>
           {/* courses */}
-            <CoursesGrid />
+          <CoursesGrid />
         </div>
         {/* testimonial */}
         <div className="testimonial-section">
@@ -132,6 +134,155 @@ export function HomePage() {
           </div>
           {/* testimoails */}
           <TestimonialGrid />
+        </div>
+        {/* our pricing */}
+        <div className="price-section">
+          <div className="price-header">
+            <div className="price-text">
+              <h3>Our Pricing</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam
+                eget elit id imperdiet et. Cras eu sit dignissim lorem nibh et.
+                Ac cum eget habitasse in velit fringilla feugiat senectus in.
+              </p>
+            </div>
+            <div className="pricing-btn">
+              <button
+                className={`monthly-btn ${plan === "monthly" ? "active" : ""}`}
+                onClick={() => setPlan("monthly")}
+              >
+                Monthly
+              </button>
+
+              <button
+                className={`yearly-btn ${plan === "yearly" ? "active" : ""}`}
+                onClick={() => setPlan("yearly")}
+              >
+                Yearly
+              </button>
+            </div>
+          </div>
+          {/* prices */}
+          <div className="price-grid">
+            {/* FREE */}
+            <div className="price-card">
+              <h4 className="plan-title">Free Plan</h4>
+
+              <h2>
+                $0 <span>/ {plan === "monthly" ? "month" : "year"}</span>
+              </h2>
+              <div className="features-box">
+                <h5>Available Features</h5>
+
+                <div className="features">
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>{" "}
+                    Access to selected free courses.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>{" "}
+                    Limited course materials and resources.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>{" "}
+                    Basic community support.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>{" "}
+                    No certification upon completion.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>{" "}
+                    Ad-supported platform.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaTimes />
+                    </span>{" "}
+                    Access to exclusive Pro Plan community forums.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaTimes />
+                    </span>{" "}
+                    Early access to new courses and updates.
+                  </p>
+                </div>
+              </div>
+
+              <button className="start-btn">Get Started</button>
+            </div>
+
+            {/* PRO */}
+            <div className="price-card">
+              <h4 className="plan-title">Pro Plan</h4>
+
+              <h2>
+                {plan === "monthly" ? "$79" : "$790"}
+                <span>/ {plan === "monthly" ? "month" : "year"}</span>
+              </h2>
+              <div className="features-box">
+                <h5>Available Features</h5>
+
+                <div className="features">
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>{" "}
+                    Unlimited access to all courses.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>
+                    Unlimited course materials and resources.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>
+                    Priority support from instructors.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>
+                    Course completion certificates.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>
+                    Ad-free experience.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>
+                    Access to exclusive Pro Plan forums.
+                  </p>
+                  <p>
+                    <span className="icon-box">
+                      <FaCheck />
+                    </span>
+                    Early access to new courses and updates.
+                  </p>
+                </div>
+              </div>
+
+              <button className="start-btn">Get Started</button>
+            </div>
+          </div>
         </div>
       </div>
 
