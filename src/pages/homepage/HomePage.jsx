@@ -149,14 +149,14 @@ export function HomePage() {
             </div>
             <div className="pricing-btn">
               <button
-                className={`monthly-btn ${plan === "monthly" ? "active" : ""}`}
+                className={`monthly-btn ${plan === "monthly" ? "pricing-active" : ""}`}
                 onClick={() => setPlan("monthly")}
               >
                 Monthly
               </button>
 
               <button
-                className={`yearly-btn ${plan === "yearly" ? "active" : ""}`}
+                className={`yearly-btn ${plan === "yearly" ? "pricing-active" : ""}`}
                 onClick={() => setPlan("yearly")}
               >
                 Yearly

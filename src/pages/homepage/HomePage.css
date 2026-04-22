@@ -242,7 +242,7 @@
   color: #4c4c4d;
   font-size: 14px;
 }
-.active {
+.pricing-active {
   background: #ff9500;
   color: #fff;
 }
@@ -365,12 +365,7 @@
   transform: translateY(-8px);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
-/* .faq-body {
-  display: flex;
-  align-items: center;
-  justify-content: center;
 
-} */
 .all-faq h2{
   
 font-weight: 600;

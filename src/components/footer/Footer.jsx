@@ -1,11 +1,14 @@
 import "./Footer.css";
+import { Link } from "react-router-dom";
 
 export function Footer() {
   return (
     <div className="footer">
       <div className="footer-cont">
         <div className="logo-contact">
-          <img src="icons/logo.png" alt="" />
+           <Link to="/" className="logo">
+            <img src="/icons/logo.png" alt="" />
+          </Link>
           <div className="contact">
             <div className="email info">
               <img src="/icons/email.png" alt="" />
